@@ -1,5 +1,5 @@
-const cognitoDomain = 'https://justlog.auth.us-east-1.amazoncognito.com';
-const clientId = '11h4ggbj2m9hehirq0n7hcq5m8';
+const cognitoDomain = 'https://babylog.auth.us-east-1.amazoncognito.com';
+const clientId = '2s1bq45trd01081lkchbdpem8i';
 const scopes = 'openid email profile';
 
 function redirectUri(): string {
@@ -151,7 +151,7 @@ async function exchangeForAPIKey(cognitoToken: string): Promise<void> {
         return;
     }
     try {
-        const base = 'https://k24xsd279c.execute-api.us-east-1.amazonaws.com';
+        const base = 'https://n47vxvn1v9.execute-api.us-east-1.amazonaws.com';
         const headers = { 'Authorization': `Bearer ${cognitoToken}`, 'Content-Type': 'application/json' };
 
         const resp = await fetch(`${base}/api/token`, {
@@ -176,7 +176,7 @@ async function saveTimezone(): Promise<void> {
     }
     try {
         const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
-        await fetch('https://k24xsd279c.execute-api.us-east-1.amazonaws.com/api/profile', {
+        await fetch('https://n47vxvn1v9.execute-api.us-east-1.amazonaws.com/api/profile', {
             method: 'PUT',
             headers: {
                 'Authorization': `Bearer ${apiKey}`,

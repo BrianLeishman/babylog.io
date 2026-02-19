@@ -2,7 +2,7 @@ import axios from 'axios';
 import { getAccessToken, clearTokens } from './auth';
 
 const apiBase = document.querySelector<HTMLMetaElement>('meta[name="api-base"]')?.content
-    ?? 'https://k24xsd279c.execute-api.us-east-1.amazonaws.com';
+    ?? 'https://n47vxvn1v9.execute-api.us-east-1.amazonaws.com';
 
 export const api = axios.create({
     baseURL: apiBase,

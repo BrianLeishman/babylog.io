@@ -19,7 +19,7 @@ type User struct {
 	Picture string `json:"picture"`
 }
 
-const cognitoDomain = "https://justlog.auth.us-east-1.amazoncognito.com"
+const cognitoDomain = "https://babylog.auth.us-east-1.amazoncognito.com"
 
 func FromToken(ctx context.Context, accessToken string) (User, error) {
 	// Try API key lookup first

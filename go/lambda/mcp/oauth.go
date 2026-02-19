@@ -17,9 +17,9 @@ import (
 )
 
 const (
-	baseURL       = "https://k24xsd279c.execute-api.us-east-1.amazonaws.com"
-	cognitoDomain = "https://justlog.auth.us-east-1.amazoncognito.com"
-	cognitoClient = "11h4ggbj2m9hehirq0n7hcq5m8"
+	baseURL       = "https://n47vxvn1v9.execute-api.us-east-1.amazonaws.com"
+	cognitoDomain = "https://babylog.auth.us-east-1.amazoncognito.com"
+	cognitoClient = "2s1bq45trd01081lkchbdpem8i"
 )
 
 func handleProtectedResource(w http.ResponseWriter, r *http.Request) {

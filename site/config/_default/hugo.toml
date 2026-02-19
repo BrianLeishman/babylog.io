@@ -3,7 +3,7 @@ title = "BabyLog"
 theme = []
 
 [params]
-apiBase = "https://k24xsd279c.execute-api.us-east-1.amazonaws.com"
+apiBase = "https://n47vxvn1v9.execute-api.us-east-1.amazonaws.com"
 [[module.mounts]]
 source = "layouts"
 target = "layouts"

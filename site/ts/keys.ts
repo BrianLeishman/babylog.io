@@ -67,7 +67,7 @@ export async function renderKeys(container: HTMLElement): Promise<void> {
     container.innerHTML = '<div class="text-center py-4"><div class="spinner-border" role="status"></div></div>';
 
     const keys = await fetchAPIKeys();
-    const endpoint = 'https://k24xsd279c.execute-api.us-east-1.amazonaws.com/mcp';
+    const endpoint = 'https://n47vxvn1v9.execute-api.us-east-1.amazonaws.com/mcp';
 
     keys.sort((a, b) => a.created_at.localeCompare(b.created_at));
     const keyRows = keys.length > 0
